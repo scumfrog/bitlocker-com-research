@@ -134,6 +134,9 @@ Likely 25–30 additional methods exist.
 ### 2. Cross-version comparison  
 Windows 8 → 10 → 11 may reveal deprecated functionality.
 
+### 2.5 Reverse engineering (CLSID -> host -> module -> call chain)
+See `REVERSE_ENGINEERING.md` for a VM runbook to map `{A7A63E5C-3877-4840-8727-C1EA9D7A4D50}` to its AppID, identify the hosting `dllhost.exe`, and walk stack traces from `IDispatch::Invoke` into the server module(s).
+
 ### 3. Investigate related CLSIDs  
 Notably in:
 - Windows Update Agent
